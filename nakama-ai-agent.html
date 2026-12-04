@@ -103,6 +103,11 @@ pre.code::before{content:attr(data-lang);position:absolute;top:.7em;left:1.1em;f
 pre.code::after{content:"";position:absolute;top:.75em;right:5.4em;width:.55em;height:.55em;border-radius:50%;background:var(--pink);box-shadow:1em 0 var(--amber),2em 0 var(--green)}
 pre.code button{position:absolute;top:.4em;right:.5em;font:700 .6em var(--f);background:#17294d;color:#e8f0ff;border:1px solid #2c4274;border-radius:7px;padding:.25em .7em;cursor:pointer}
 pre.code button:hover{border-color:var(--ct)}
+.rd{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;font-size:.85em}
+.rd>div{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:12px;padding:.6em .7em;text-align:center}
+.rd>div b{display:block;font:700 1em var(--m);overflow-wrap:anywhere}
+.rd>div small{display:block;color:var(--muted);font-size:.62em;margin-top:.35em;line-height:1.3}
+.rd>div.rA{border-top-color:var(--amber)}.rd>div.rG{border-top-color:var(--green)}.rd>div.rP{border-top-color:var(--pink)}.rd>div.rV{border-top-color:var(--violet)}
 pre.code.sm{font-size:clamp(10px,min(1.2vw,2.05vh),17px)}
 .k-c{color:#7f94b8;font-style:italic}.k-s{color:var(--cg)}.k-f{color:var(--ca)}.k-v{color:var(--cp)}
 .k-x{color:var(--ct);font-weight:700}.k-w{color:var(--cv)}.k-n{color:var(--ca)}.k-k{color:var(--ct)}
@@ -167,10 +172,10 @@ pre.code.sm{font-size:clamp(10px,min(1.2vw,2.05vh),17px)}
   <h2>Yang kita kerjakan hari ini</h2>
   <div class="row c4" style="font-size:.9em">
     <div class="card"><svg class="ic"><use href="#i-brain"/></svg><h3>1. Konsep</h3><p>Apa itu AI agent dan cara kerjanya.</p></div>
-    <div class="card am"><svg class="ic"><use href="#i-key"/></svg><h3>2. Gateway</h3><p>Satu key, banyak model. Tes dengan curl dan SDK.</p></div>
-    <div class="card gr"><svg class="ic"><use href="#i-box"/></svg><h3>3. Nakama</h3><p>Install, hubungkan provider, buat agent.</p></div>
-    <div class="card pk"><svg class="ic"><use href="#i-plug"/></svg><h3>4. Tools</h3><p>Skills, MCP, dan Composio.</p></div>
-    <div class="card vi"><svg class="ic"><use href="#i-chat"/></svg><h3>5. Channel</h3><p>Pasang agent di Telegram.</p></div>
+    <div class="card am"><svg class="ic"><use href="#i-cloud"/></svg><h3>2. Gateway</h3><p>Satu key, banyak model. Tes dengan curl dan SDK.</p></div>
+    <div class="card gr"><svg class="ic"><use href="#i-key"/></svg><h3>3. Model dan key</h3><p>Pilih model, hitung biaya, atur API key.</p></div>
+    <div class="card pk"><svg class="ic"><use href="#i-box"/></svg><h3>4. Nakama</h3><p>Install, hubungkan provider, buat agent.</p></div>
+    <div class="card vi"><svg class="ic"><use href="#i-plug"/></svg><h3>5. Tools dan channel</h3><p>Skills, MCP, Composio, Telegram.</p></div>
     <div class="card"><svg class="ic"><use href="#i-layers"/></svg><h3>6. Prompt</h3><p>Prompt agent yang andal dan aman.</p></div>
     <div class="card am"><svg class="ic"><use href="#i-code"/></svg><h3>7. Agent JS</h3><p>Agent lokal dengan JavaScript.</p></div>
     <div class="card gr"><svg class="ic"><use href="#i-shield"/></svg><h3>8. Produksi</h3><p>Biaya, keamanan, masalah.</p></div>
@@ -446,10 +451,239 @@ console.log("biaya USD:", resp.usage.cost);</pre>
   <div class="ck"><b>CEK</b><span>Jalankan ulang dengan <code class="i">claude-sonnet-5</code> dan bandingkan biayanya.</span></div>
 </section>
 
-<!-- 23 -->
+<!-- ===== BAGIAN 5: MODEL DAN API KEY ===== -->
 <section class="s sec" aria-label="Bagian 5">
   <span class="eyebrow">Bagian 5</span>
   <div class="big">05</div>
+  <h2>Memilih model dan API key</h2>
+</section>
+
+<section class="s" aria-label="Baca halaman Models">
+  <h2>Membaca satu baris <span class="t">di halaman Models</span></h2>
+  <div class="rd" role="img" aria-label="Contoh baris model gpt-5-mini dengan tujuh kolom">
+    <div><b>gpt-5-mini</b><small>Nama model. Isi persis ini di field <code class="i">model</code>.</small></div>
+    <div class="rA"><b>Vision</b><small>Kemampuan. Model bisa membaca gambar.</small></div>
+    <div class="rG"><b>openai</b><small>Penyedia model.</small></div>
+    <div class="rP"><b>$0.30/M</b><small>Harga input per 1 juta token.</small></div>
+    <div class="rP"><b>$2.40/M</b><small>Harga output per 1 juta token.</small></div>
+    <div class="rV"><b>$0.03/M</b><small>Harga input ter-cache per 1 juta token.</small></div>
+    <div class="rG"><b>272,000</b><small>Konteks maksimum dalam token.</small></div>
+  </div>
+  <p class="w">Urutan kolom saya baca dari daftar yang Anda unggah, yang tidak memuat header. Cocokkan dengan header di halaman Models sebelum menghitung biaya.</p>
+</section>
+
+<section class="s" aria-label="Badge dan mode">
+  <h2>Mode model <span class="t">menentukan endpoint</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Mode</th><th>Endpoint</th><th>Contoh model</th></tr></thead>
+    <tbody>
+      <tr><td class="n">chat</td><td>/v1/chat/completions, /v1/responses, /v1/messages</td><td>gpt-5-mini</td></tr>
+      <tr><td class="n">embedding</td><td>/v1/embeddings</td><td>text-embedding-3-small</td></tr>
+      <tr><td class="n">decision</td><td>/v1/decisions</td><td>jev-1.13.0</td></tr>
+    </tbody></table></div>
+  <ul class="big" style="font-size:.8em">
+    <li><b class="a">Vision</b>: menerima gambar sebagai input.</li>
+    <li><b class="v">Thinking</b>: mendukung penalaran, atur lewat <code class="i">reasoning_effort</code>.</li>
+  </ul>
+  <div class="wn"><b>Model di endpoint yang salah menghasilkan 400.</b> Cek mode-nya dulu.</div>
+</section>
+
+<section class="s" aria-label="Harga bertingkat">
+  <h2>Dua harga <span class="t">dalam satu kolom</span></h2>
+  <p class="w">Beberapa model menampilkan satu harga biasa dan satu harga bertanda <b>Over</b> dengan angka ambang token. Contoh nyata dari daftar: gemini/gemini-3.1-pro-preview.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Per 1 juta token</th><th>Sampai ambang</th><th>Over 200K</th></tr></thead>
+    <tbody>
+      <tr><td>Input</td><td class="n">$2.40</td><td class="n">$4.80</td></tr>
+      <tr><td>Output</td><td class="n">$14.40</td><td class="n">$21.60</td></tr>
+      <tr><td>Input ter-cache</td><td class="n">$0.24</td><td class="n">$0.48</td></tr>
+    </tbody></table></div>
+  <p class="w">Tarif kedua berlaku untuk permintaan yang melewati ambang tersebut. Sebagian besar model hanya punya satu tarif.</p>
+</section>
+
+<section class="s" aria-label="Hitung biaya">
+  <h2>Hitung biaya <span class="t">sendiri</span></h2>
+  <pre class="code" data-lang="text">biaya = token_input  x harga_input  / 1.000.000
+      + token_output x harga_output / 1.000.000</pre>
+  <p class="w">Uji rumusnya dengan contoh respons di dokumentasi gateway: gpt-5-mini, 9 token input, 12 token output.</p>
+  <pre class="code" data-lang="text">9  x 0.30 / 1.000.000 = 0.0000027
+12 x 2.40 / 1.000.000 = 0.0000288
+total                 = 0.0000315   (sama dengan usage.cost)</pre>
+</section>
+
+<section class="s prac" aria-label="Latihan 1">
+  <div><span class="tag">LATIHAN 1</span></div>
+  <h2>Hitung dulu, lalu cocokkan</h2>
+  <p class="w">Satu permintaan memakai 2.000 token input dan 500 token output. Berapa biayanya di tiga model ini?</p>
+  <div class="tw"><table>
+    <thead><tr><th>Model</th><th>Input / Output per 1M</th><th>Per permintaan</th><th>Per 1.000 permintaan</th></tr></thead>
+    <tbody>
+      <tr><td class="n">deepseek-v4-flash</td><td>$0.18 / $0.72</td><td class="n">$0.00072</td><td class="n">$0.72</td></tr>
+      <tr><td class="n">gpt-5-mini</td><td>$0.30 / $2.40</td><td class="n">$0.0018</td><td class="n">$1.80</td></tr>
+      <tr><td class="n">claude-sonnet-5</td><td>$2.40 / $12.00</td><td class="n">$0.0108</td><td class="n">$10.80</td></tr>
+    </tbody></table></div>
+  <div class="ck"><b>CEK</b><span>Model termahal sekitar 15 kali lebih mahal dari yang termurah untuk beban yang sama.</span></div>
+</section>
+
+<section class="s prac" aria-label="Lima pertanyaan">
+  <div><span class="tag">PANDUAN</span></div>
+  <h2>Lima pertanyaan memilih model</h2>
+  <ol class="st">
+    <li><div><b>Jenis tugasnya?</b> Chat, embedding, atau decision menentukan endpoint.</div></li>
+    <li><div><b>Perlu membaca gambar?</b> Pilih model berlabel Vision.</div></li>
+    <li><div><b>Perlu bernalar bertahap?</b> Pilih Thinking dan atur <code class="i">reasoning_effort</code>.</div></li>
+    <li><div><b>Seberapa panjang inputnya?</b> Lihat kolom konteks maksimum.</div></li>
+    <li><div><b>Berapa anggarannya?</b> Hitung biaya per 1.000 permintaan.</div></li>
+  </ol>
+  <div class="ck"><b>LALU</b><span>Uji dua atau tiga kandidat dengan prompt yang sama sebelum memutuskan.</span></div>
+</section>
+
+<section class="s" aria-label="Titik awal model">
+  <h2>Titik awal <span class="t">per kebutuhan</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Kebutuhan</th><th>Coba dulu</th><th>Catatan</th></tr></thead>
+    <tbody>
+      <tr><td>Klasifikasi, ekstraksi singkat</td><td class="n">gpt-5-nano, deepseek-v4-flash</td><td>Harga sangat rendah</td></tr>
+      <tr><td>Ya atau tidak, routing</td><td class="n">jev-1.13.0</td><td>Lewat /v1/decisions, hasil berupa probabilitas</td></tr>
+      <tr><td>Chat dan agent ringan</td><td class="n">gpt-5-mini</td><td>Awal yang seimbang</td></tr>
+      <tr><td>Agent banyak langkah dan tool</td><td class="n">claude-sonnet-5, gpt-5.4</td><td>Harga lebih tinggi, uji dulu</td></tr>
+      <tr><td>Dokumen sangat panjang</td><td class="n">Konteks 1.000.000</td><td>Cek kolom konteks</td></tr>
+      <tr><td>Pencarian dan RAG</td><td class="n">text-embedding-3-small</td><td>Lewat /v1/embeddings</td></tr>
+    </tbody></table></div>
+  <p class="w">Ini titik awal untuk dicoba, bukan peringkat kualitas. Putuskan dari hasil uji dengan data Anda.</p>
+</section>
+
+<section class="s prac" aria-label="Latihan 2">
+  <div><span class="tag">LATIHAN 2</span></div>
+  <h2>Adu tiga model, prompt sama</h2>
+  <pre class="code" data-lang="bash">P="Ringkas AI agent dalam 2 kalimat."
+for m in gpt-5-mini deepseek-v4-flash claude-haiku-4-5; do
+  echo "== $m"
+  curl -s https://ai.nocturnailed.com/v1/chat/completions \
+    -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
+    -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"$P\"}]}" \
+    | jq '{jawaban: .choices[0].message.content, biaya: .usage.cost}'
+done</pre>
+  <div class="ck"><b>CEK</b><span>Butuh <code class="i">jq</code>. Bandingkan kualitas jawaban dan biaya, lalu catat model pilihan Anda.</span></div>
+</section>
+
+<section class="s" aria-label="Baca respons">
+  <h2>Membaca <span class="t">respons API</span></h2>
+  <pre class="code" data-lang="json">{
+  "model": "gpt-5-mini",
+  "choices": [{ "message": { "content": "Halo! Ada yang bisa dibantu?" }, "finish_reason": "stop" }],
+  "usage": { "prompt_tokens": 9, "completion_tokens": 12, "total_tokens": 21, "cost": 0.0000315 }
+}</pre>
+  <div class="row c4" style="font-size:.78em">
+    <div class="card"><b class="t">choices[0].message.content</b><p>Teks jawaban model.</p></div>
+    <div class="card am"><b class="a">finish_reason</b><p><code class="i">stop</code> berarti selesai. <code class="i">length</code> berarti terpotong.</p></div>
+    <div class="card pk"><b class="p">prompt_tokens, completion_tokens</b><p>Token input dan output yang ditagih.</p></div>
+    <div class="card gr"><b class="g">usage.cost</b><p>Biaya permintaan dalam USD.</p></div>
+  </div>
+  <p class="w">Kredit yang tipis menurunkan batas output otomatis, jadi jawaban bisa terpotong. Cek <code class="i">finish_reason</code> sebelum menyimpulkan model bermasalah.</p>
+</section>
+
+<section class="s" aria-label="Satu key satu tujuan">
+  <span class="eyebrow">API key</span>
+  <h2>Satu key, <span class="t">satu tujuan</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Key (contoh nama)</th><th>Credit limit</th><th>Model yang diizinkan</th></tr></thead>
+    <tbody>
+      <tr><td class="n">belajar-dev</td><td>Kecil</td><td>gpt-5-mini</td></tr>
+      <tr><td class="n">agent-cs-prod</td><td>Sedang</td><td>gpt-5-mini, claude-haiku-4-5</td></tr>
+      <tr><td class="n">rag-embedding</td><td>Kecil</td><td>text-embedding-3-small</td></tr>
+    </tbody></table></div>
+  <ul class="big" style="font-size:.82em">
+    <li>Pisahkan key untuk pengembangan dan produksi.</li>
+    <li>Bila satu key bocor, Anda hanya mencabut satu dan sisanya aman.</li>
+    <li>Contoh di atas ilustrasi, sesuaikan dengan proyek Anda.</li>
+  </ul>
+</section>
+
+<section class="s" aria-label="Cara key dikirim">
+  <h2>Cara key <span class="t">dikirim</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Alat</th><th>Base URL</th><th>Cara kirim key</th></tr></thead>
+    <tbody>
+      <tr><td>OpenAI SDK, curl</td><td class="n">https://ai.nocturnailed.com/v1</td><td>Authorization: Bearer sk-xxxx</td></tr>
+      <tr><td>Anthropic SDK, Claude Code</td><td class="n">https://ai.nocturnailed.com</td><td>x-api-key atau ANTHROPIC_AUTH_TOKEN</td></tr>
+    </tbody></table></div>
+  <ul class="big" style="font-size:.82em">
+    <li>Gateway menerima kedua bentuk header.</li>
+    <li>Perhatikan <code class="i">/v1</code>: ada di base URL OpenAI, tidak ada di Anthropic.</li>
+    <li>Baca key dari variabel lingkungan, jangan tulis di kode.</li>
+  </ul>
+</section>
+
+<section class="s prac" aria-label="Uji key">
+  <div><span class="tag">DIAGNOSIS</span></div>
+  <h2>Key saya valid?</h2>
+  <pre class="code" data-lang="bash">curl -s -o /dev/null -w "%{http_code}\n" \
+  https://ai.nocturnailed.com/v1/models \
+  -H "Authorization: Bearer $API_KEY"</pre>
+  <div class="tw"><table>
+    <thead><tr><th>Hasil</th><th>Artinya</th></tr></thead>
+    <tbody>
+      <tr><td class="n">200</td><td>Key dikenali. Masalah ada di model, kredit, atau permintaan.</td></tr>
+      <tr><td class="n">401</td><td>Key hilang, salah, atau dicabut.</td></tr>
+    </tbody></table></div>
+</section>
+
+<section class="s" aria-label="Urutan memeriksa error">
+  <h2>Urutan memeriksa <span class="t">saat error</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th>Kode</th><th>Penyebab</th><th>Periksa</th></tr></thead>
+    <tbody>
+      <tr><td class="n">401</td><td>Key tidak valid</td><td>Header dan ejaan key</td></tr>
+      <tr><td class="n">403</td><td>Model di luar allow-list key</td><td>Allow-list di halaman API Keys</td></tr>
+      <tr><td class="n">404</td><td>Nama model tidak dikenal</td><td>Salin nama dari daftar Models</td></tr>
+      <tr><td class="n">400</td><td>Field kurang atau model di endpoint salah</td><td>Mode model dan isi permintaan</td></tr>
+      <tr><td class="n">402</td><td>Kredit akun habis atau limit key tercapai</td><td>Saldo dan credit limit key</td></tr>
+      <tr><td class="n">429</td><td>Batas laju per key atau per akun</td><td>Beri jeda lalu coba lagi</td></tr>
+    </tbody></table></div>
+</section>
+
+<section class="s prac" aria-label="Latihan 3">
+  <div><span class="tag">LATIHAN 3</span></div>
+  <h2>Buat key terbatas, lalu sengaja gagal</h2>
+  <ol class="st">
+    <li><div>Di <b>API Keys</b>, buat key baru: credit limit kecil dan allow-list hanya <code class="i">gpt-5-mini</code>.</div></li>
+    <li><div>Panggil model di luar allow-list:</div></li>
+  </ol>
+  <pre class="code" data-lang="bash">export KEY_KECIL="sk-xxxx"
+curl -s -w "\n%{http_code}\n" https://ai.nocturnailed.com/v1/chat/completions \
+  -H "Authorization: Bearer $KEY_KECIL" -H "Content-Type: application/json" \
+  -d '{"model":"claude-sonnet-5","messages":[{"role":"user","content":"Halo"}]}'</pre>
+  <div class="ck"><b>CEK</b><span>Muncul 403. Ganti ke <code class="i">gpt-5-mini</code> dan hasilnya 200. Itu bukti pagar key bekerja.</span></div>
+</section>
+
+<section class="s" aria-label="Key bocor">
+  <h2>Key bocor? <span class="p">Lakukan ini</span></h2>
+  <ol class="st" style="font-size:.9em">
+    <li><div>Cabut key di halaman <b>API Keys</b> sekarang juga.</div></li>
+    <li><div>Buat key baru dengan credit limit dan allow-list.</div></li>
+    <li><div>Ganti nilainya di variabel lingkungan dan server.</div></li>
+    <li><div>Cek halaman usage untuk pemakaian yang tidak Anda kenal.</div></li>
+    <li><div>Jika key sempat masuk Git, anggap sudah terbuka. Mencabutnya tetap wajib.</div></li>
+  </ol>
+</section>
+
+<section class="s" aria-label="Checklist model dan key">
+  <h2>Checklist <span class="t">model dan key</span></h2>
+  <ul class="big">
+    <li>Mode model cocok dengan endpoint yang dipakai.</li>
+    <li>Kemampuan (Vision, Thinking) dan konteks sesuai kebutuhan.</li>
+    <li>Biaya per 1.000 permintaan sudah dihitung.</li>
+    <li>Dua sampai tiga kandidat sudah diuji dengan prompt yang sama.</li>
+    <li>Satu key per tujuan, dengan credit limit dan allow-list.</li>
+    <li>Key hanya di variabel lingkungan, tidak di kode atau Git.</li>
+  </ul>
+</section>
+
+<!-- 23 -->
+<section class="s sec" aria-label="Bagian 6">
+  <span class="eyebrow">Bagian 6</span>
+  <div class="big">06</div>
   <h2>Install Nakama</h2>
 </section>
 
@@ -569,9 +803,9 @@ Kamu mengakui jika tidak tahu dan tidak mengarang fakta.
 </section>
 
 <!-- 33 -->
-<section class="s sec" aria-label="Bagian 6">
-  <span class="eyebrow">Bagian 6</span>
-  <div class="big">06</div>
+<section class="s sec" aria-label="Bagian 7">
+  <span class="eyebrow">Bagian 7</span>
+  <div class="big">07</div>
   <h2>Tools, skills, dan channel</h2>
 </section>
 
@@ -640,9 +874,9 @@ dan sebutkan sumbernya.</pre>
 </section>
 
 <!-- ===== BAGIAN 7: PROMPT ===== -->
-<section class="s sec" aria-label="Bagian 7">
-  <span class="eyebrow">Bagian 7</span>
-  <div class="big">07</div>
+<section class="s sec" aria-label="Bagian 8">
+  <span class="eyebrow">Bagian 8</span>
+  <div class="big">08</div>
   <h2>Prompt untuk agent</h2>
 </section>
 
@@ -762,9 +996,9 @@ Jawaban: {"kategori":"tagihan","urgensi":"tinggi","ringkasan":"Tagihan ganda, mi
 </section>
 
 <!-- ===== BAGIAN 8: AGENT JAVASCRIPT ===== -->
-<section class="s sec" aria-label="Bagian 8">
-  <span class="eyebrow">Bagian 8</span>
-  <div class="big">08</div>
+<section class="s sec" aria-label="Bagian 9">
+  <span class="eyebrow">Bagian 9</span>
+  <div class="big">09</div>
   <h2>Agent sederhana dengan JavaScript</h2>
 </section>
 
@@ -957,9 +1191,9 @@ Agent&gt; Sekarang Jumat, 4 Desember 2026 pukul 22.35 WIB. Hasil 12 x 8 + 5 adal
 </section>
 
 <!-- 38 -->
-<section class="s sec" aria-label="Bagian 9">
-  <span class="eyebrow">Bagian 9</span>
-  <div class="big">09</div>
+<section class="s sec" aria-label="Bagian 10">
+  <span class="eyebrow">Bagian 10</span>
+  <div class="big">10</div>
   <h2>Biaya, keamanan, masalah</h2>
 </section>
 
@@ -1102,10 +1336,10 @@ docker run -d -p 127.0.0.1:4311:4310 ...</pre>
 (function(){
   /* pewarna sintaks kecil */
   function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
-  var CMD="curl|docker|bun|npm|pip|export|cd|git|cp|pm2|echo|printf|umask|openssl";
+  var CMD="curl|docker|bun|npm|pip|export|cd|git|cp|pm2|echo|printf|umask|openssl|jq|node|mkdir";
   var KW="import|from|def|return|for|in|try|except|raise|if|else|as|await|const|let|new|class|print|async|function|while|break|catch";
   var R={
-    bash:new RegExp('(#[^\\n]*)|("(?:[^"\\\\]|\\\\.)*"|\'(?:[^\'\\\\]|\\\\.)*\')|(\\$\\{?[A-Za-z_#][A-Za-z0-9_]*\\}?)|((?:^|\\s)--?[A-Za-z][\\w-]*)|\\b('+CMD+')\\b|(\\b\\d+(?:\\.\\d+)*\\b)','gm'),
+    bash:new RegExp('(#[^\\n]*)|("(?:[^"\\\\]|\\\\.)*"|\'(?:[^\'\\\\]|\\\\.)*\')|(\\$\\{?[A-Za-z_#][A-Za-z0-9_]*\\}?)|((?:^|\\s)--?[A-Za-z][\\w-]*)|\\b('+CMD+')\\b|((?<![\\w.-])\\d+(?:\\.\\d+)*(?![\\w-]))','gm'),
     code:new RegExp('(#[^\\n]*|//[^\\n]*)|("(?:[^"\\\\]|\\\\.)*"|\'(?:[^\'\\\\]|\\\\.)*\'|`(?:[^`\\\\]|\\\\.)*`)|\\b('+KW+')\\b|(\\b\\d+(?:\\.\\d+)*\\b)','g'),
     json:/("(?:[^"\\]|\\.)*")|(\b-?\d+(?:\.\d+)?(?:e-?\d+)?\b)|\b(true|false|null)\b/g,
     md:/(^#[^\n]*)|(^\s*(?:-|\d+\.)\s)/gm,
