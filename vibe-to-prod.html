@@ -2046,6 +2046,93 @@
     a.btn { display: inline-block; margin: 6px 10px 0 0; padding: 8px 18px; border-radius: 100px; background: var(--accent); color: #fff !important;
       font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700; text-decoration: none; letter-spacing: 0.05em; }
   </style>
+  <style>/* ===== TEMA BARU: Midnight Aurora ===== */
+:root {
+  --bg: #060a1c; --bg-card: rgba(255,255,255,0.055);
+  --accent: #8b7bff; --accent-bright: #a99bff; --accent-2: #22d3ee; --accent-3: #f472b6;
+  --lime: #a3e635; --glow: rgba(139,123,255,0.25);
+  --text: #f3f6ff; --text-dim: #b9c3e3; --muted: #8592b8;
+  --line: rgba(160,175,255,0.22); --line-soft: rgba(160,175,255,0.12);
+  --code-bg: #03050f; --green: #34d399; --amber: #fbbf24; --red: #fb7185;
+}
+html, body { background: var(--bg); }
+.slide { background:
+  radial-gradient(ellipse 60% 50% at 8% 0%, rgba(139,123,255,0.28), transparent 60%),
+  radial-gradient(ellipse 50% 45% at 100% 100%, rgba(34,211,238,0.18), transparent 60%),
+  radial-gradient(ellipse 35% 30% at 95% 5%, rgba(244,114,182,0.14), transparent 60%),
+  linear-gradient(180deg, #070c22, #050818); }
+.slide::before { content:''; position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background-image: linear-gradient(rgba(160,175,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(160,175,255,0.07) 1px, transparent 1px);
+  background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 85%); mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 85%); }
+.bg-layer { display:none !important; }
+.blob { opacity: .35 !important; filter: blur(90px) !important; }
+.bg-anim, .content, .topbar, .title-hero, .title-meta-row { position: relative; z-index: 1; }
+.bg-anim { position:absolute; z-index:0; }
+h2.title { font-weight: 800; letter-spacing: -0.03em; }
+h2.title .accent, h1.display .accent, .pull-quote .accent, .takeaway-num, .stat-value {
+  background: linear-gradient(95deg, #a99bff 0%, #22d3ee 55%, #a3e635 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent !important; -webkit-text-fill-color: transparent; }
+.takeaway-num { -webkit-text-stroke: 0 !important; }
+.eyebrow { color: var(--accent-2); }
+.eyebrow::before { background: linear-gradient(90deg, var(--accent), var(--accent-2)); height:3px; }
+.card, .flow-node, .stat, .highlight-box, .comp-table, .code-block { backdrop-filter: blur(6px); }
+.card { background: linear-gradient(160deg, rgba(255,255,255,0.09), rgba(255,255,255,0.03)) !important;
+  border: 1px solid var(--line) !important; border-radius: 18px !important; box-shadow: 0 10px 40px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.08) !important; }
+.card::before, .card::after { background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--lime)) !important; }
+.card-title { color: var(--text) !important; font-family:'Space Grotesk',sans-serif !important; }
+.card-body { color: var(--text-dim) !important; }
+.card-num { color: var(--accent-2) !important; }
+a.linkcard:hover { border-color: var(--accent-2) !important; box-shadow: 0 0 0 1px var(--accent-2), 0 14px 44px rgba(34,211,238,.25) !important; }
+.linkurl { color: var(--lime) !important; }
+.highlight-box { background: linear-gradient(90deg, rgba(139,123,255,0.18), rgba(34,211,238,0.08)) !important; border: 1px solid var(--line) !important;
+  border-left: 5px solid var(--accent-2) !important; border-radius: 14px !important; color: var(--text) !important; }
+.highlight-box strong { color: var(--lime) !important; }
+.stat { border-left: 4px solid var(--accent-2) !important; background: rgba(255,255,255,0.04) !important; border-radius: 0 14px 14px 0; }
+.stat-label { color: var(--muted) !important; }
+.comp-table { background: rgba(255,255,255,0.04) !important; border: 1px solid var(--line) !important; border-radius: 16px; overflow: hidden; }
+.comp-table th { background: rgba(139,123,255,0.22) !important; color: var(--accent-bright) !important; }
+.comp-table td { color: var(--text-dim) !important; border-color: var(--line-soft) !important; }
+.comp-table tr.highlight td { background: rgba(34,211,238,0.12) !important; color: var(--text) !important; }
+.code-block { background: #03050f !important; border: 1px solid var(--line) !important; border-radius: 14px !important; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+.code-block pre { color: #d6defc !important; }
+.pill { background: rgba(139,123,255,0.2) !important; color: var(--accent-bright) !important; border-color: var(--line) !important; }
+.slide-num { color: var(--accent-2) !important; } .slide-tag { background: rgba(255,255,255,0.07) !important; color: var(--text-dim) !important; border-color: var(--line) !important; }
+.pull-quote { color: var(--text) !important; border-left-color: var(--accent-2) !important; }
+a { color: var(--accent-2); }
+a.btn { background: linear-gradient(95deg, #7c5cff, #22d3ee) !important; color: #04101f !important; box-shadow: 0 8px 26px rgba(34,211,238,.28); }
+.ref-source { color: var(--muted) !important; } .ref-source a { color: var(--accent-2) !important; }
+.flow-node { background: rgba(255,255,255,0.07) !important; border-color: var(--line) !important; color: var(--text) !important; }
+.flow-node strong { color: var(--text) !important; } .flow-node span { color: var(--muted) !important; }
+.nav-controls { background: rgba(10,14,40,0.8) !important; border-color: var(--line) !important; }
+.nav-btn { color: var(--text) !important; } .nav-counter { color: var(--muted) !important; } .nav-counter .current { color: var(--accent-2) !important; }
+.hint, .hint kbd { color: var(--muted) !important; background: transparent; border-color: var(--line) !important; }
+.progress { background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--lime)) !important; }
+.logo-group img { filter: brightness(0) invert(1); }
+strong { color: var(--text); }
+.display { color: var(--text); }
+.title-tagline, .conf-info { color: var(--text-dim) !important; } .conf-info strong { color: var(--accent-2) !important; }
+.speaker-name { color: var(--text) !important; } .speaker-avatar { background: linear-gradient(135deg,#7c5cff,#22d3ee) !important; }
+.lead { color: var(--text-dim) !important; }
+/* peta */
+.gmap { position:relative; margin-top:.6vh; }
+.gmap .axis { position:relative; height:26px; border-bottom:1px solid var(--line); }
+.gmap .axis span { position:absolute; top:0; font:700 15px 'JetBrains Mono',monospace; color:var(--muted); transform:translateX(-50%); }
+.gmap .gridline { position:absolute; top:26px; bottom:0; width:1px; background:var(--line-soft); }
+.gmap .row { position:absolute; left:0; right:0; height:29px; }
+.gmap .bar { position:absolute; top:3px; height:23px; border-radius:100px; box-shadow:0 4px 18px rgba(0,0,0,.35); }
+.gmap .bar.open { -webkit-mask-image:linear-gradient(90deg,#000 80%,transparent); mask-image:linear-gradient(90deg,#000 80%,transparent); }
+.gmap .lbl { position:absolute; top:3px; height:23px; line-height:27px; font:600 13.5px 'Sora',sans-serif; color:var(--text); white-space:nowrap; }
+.gmap .lbl.in { color:#050818; font-weight:700; }
+.legend { display:flex; gap:22px; margin-top:1vh; flex-wrap:wrap; }
+.legend span { font:700 14px 'JetBrains Mono',monospace; color:var(--text-dim); display:flex; align-items:center; gap:8px; letter-spacing:.06em; }
+.legend i { width:14px; height:14px; border-radius:50%; display:inline-block; }
+.ref-source a.btn, a.btn { color:#04101f !important; }
+h1.display { font-size: clamp(5rem, 11vw, 10rem) !important; line-height: .95 !important; font-weight: 800; letter-spacing: -0.045em; }
+.title-hero { gap: 1.2vh; }
+.title-tagline { color: var(--lime) !important; letter-spacing: .18em; font-weight:700; }
+.gmap.big .row { height:46px; } .gmap.big .bar { top:6px; height:34px; }
+.gmap.big .lbl { top:6px; height:34px; line-height:37px; font-size:17.5px; }
+</style>
 </head>
 
 
@@ -2080,18 +2167,40 @@
 
     <section class="slide" data-slide="2">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">02 / 27</span><span class="slide-tag">Perjalanan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">02 / 29</span><span class="slide-tag">Perjalanan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Perjalanan Karier</div>
         <h2 class="title">Dari elektronika <span class="accent">ke produksi.</span></h2>
-        <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-top:2vh;"><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2018-2019</div><div class="card-num">Fondasi</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Elektronika</div><div class="card-body" style="font-size:0.95rem;">Praktik kerja teknisi listrik di Polman Bandung, lalu mendirikan Hadid Technology (IoT).</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2020-2021</div><div class="card-num">IoT dan robotika</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Pelatih dan pembangun</div><div class="card-body" style="font-size:0.95rem;">Melatih robotika SMK Negeri 8 Bandung (juara 2 kompetisi IoT) dan mulai membangun Nocturnailed.</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2021-2023</div><div class="card-num">Beralih ke kode</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Sistem kampus</div><div class="card-body" style="font-size:0.95rem;">Laravel di Gesit STT Bandung, lalu Software Engineer Pusdatin UTB (Laravel, Nuxt).</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2023-2025</div><div class="card-num">Mengajar</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Dosen dan mentor</div><div class="card-body" style="font-size:0.95rem;">Dosen Informatika, Dicoding, Ruby Thalib, Sanbercode, Binus Center, Dunia Coding.</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2025-kini</div><div class="card-num">Sekarang</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Direktur Data dan Informasi</div><div class="card-body" style="font-size:0.95rem;">UTB sejak Maret 2025, plus Master Trainer AI Ready ASEAN.</div></div></div><div class="stat-row" style="margin-top:2vh;"><div class="stat"><div class="stat-value">8+</div><div class="stat-label">Tahun membangun</div></div><div class="stat"><div class="stat-value">50+</div><div class="stat-label">Proyek</div></div><div class="stat"><div class="stat-value">27</div><div class="stat-label">Talk</div></div><div class="stat"><div class="stat-value">14</div><div class="stat-label">Library</div></div></div><div class="highlight-box" style="margin-top:2vh; font-size:1.05rem;"><strong>Pengakuan:</strong> Alibaba Cloud ML Specialty, Pearson GenAI Foundations, BNSP IoT, Microsoft MCE, Top 10 INOVASIA.</div>
+        <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-top:2vh;"><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2018-2019</div><div class="card-num">Fondasi</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Elektronika</div><div class="card-body" style="font-size:0.95rem;">Praktik kerja teknisi listrik di Polman Bandung, lalu mendirikan Hadid Technology (IoT).</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2020-2021</div><div class="card-num">IoT dan robotika</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Pelatih dan pembangun</div><div class="card-body" style="font-size:0.95rem;">Melatih robotika SMK Negeri 8 Bandung (juara 2 kompetisi IoT) dan mulai membangun Nocturnailed.</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2021-2023</div><div class="card-num">Beralih ke kode</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Sistem kampus</div><div class="card-body" style="font-size:0.95rem;">Laravel di Gesit STT Bandung, lalu Software Engineer Pusdatin UTB (Laravel, Nuxt).</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2023-2025</div><div class="card-num">Mengajar</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Asisten dosen dan mentor</div><div class="card-body" style="font-size:0.95rem;">Asisten dosen Informatika, Dicoding, Ruby Thalib, Sanbercode, Binus Center, Dunia Coding.</div></div><div class="card" style="display:flex; flex-direction:column; gap:8px; padding:18px 16px;"><div class="takeaway-num" style="font-size:1.5rem;">2025-kini</div><div class="card-num">Sekarang</div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.2rem; line-height:1.25;">Direktur Data dan Informasi</div><div class="card-body" style="font-size:0.95rem;">UTB sejak Maret 2025, plus Master Trainer AI Ready ASEAN.</div></div></div><div class="stat-row" style="margin-top:2vh;"><div class="stat"><div class="stat-value">8+</div><div class="stat-label">Tahun membangun</div></div><div class="stat"><div class="stat-value">50+</div><div class="stat-label">Proyek</div></div><div class="stat"><div class="stat-value">27</div><div class="stat-label">Talk</div></div><div class="stat"><div class="stat-value">14</div><div class="stat-label">Library</div></div></div><div class="highlight-box" style="margin-top:2vh; font-size:1.05rem;"><strong>Pengakuan:</strong> Alibaba Cloud ML Specialty, Pearson GenAI Foundations, BNSP IoT, Microsoft MCE, Top 10 INOVASIA.</div>
         <div class="ref-source"><a class="btn" href="https://one.nocturnailed.com" target="_blank">ONE.NOCTURNAILED.COM →</a></div>
       </div>
     </section>
 
     <section class="slide" data-slide="3">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">03 / 27</span><span class="slide-tag">Agenda</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">03 / 29</span><span class="slide-tag">Peta</span></div></div>
+      <div class="content slide-content-wrap">
+        <div class="eyebrow">Peta Pengalaman · 2017 sampai 2022</div>
+        <h2 class="title">Dari origami, IoT, <span class="accent">sampai sistem kampus.</span></h2>
+        <div class="legend"><span><i style="background:#60a5fa"></i>KAMPUS DAN INDUSTRI</span><span><i style="background:#a99bff"></i>MEMBANGUN</span><span><i style="background:#22d3ee"></i>MENGAJAR DAN MENTOR</span><span><i style="background:#a3e635"></i>KOMUNITAS DAN BELAJAR</span></div><div class="gmap big" style="height:492px;"><div class="axis"><span style="left:9.09%;">2018</span><span style="left:27.27%;">2019</span><span style="left:45.45%;">2020</span><span style="left:63.64%;">2021</span><span style="left:81.82%;">2022</span><span style="left:100.00%;">2023</span></div><div class="gridline" style="left:9.09%;"></div><div class="gridline" style="left:27.27%;"></div><div class="gridline" style="left:45.45%;"></div><div class="gridline" style="left:63.64%;"></div><div class="gridline" style="left:81.82%;"></div><div class="gridline" style="left:100.00%;"></div><div class="row" style="top:30px;"><div class="bar" style="left:3.03%; width:96.97%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl in" style="left:calc(3.03% + 14px);">Desainer dan instruktur origami →</div></div><div class="row" style="top:76px;"><div class="bar" style="left:19.70%; width:4.55%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl" style="left:calc(24.24% + 10px);">PKL teknisi listrik Polman</div></div><div class="row" style="top:122px;"><div class="bar" style="left:27.27%; width:54.55%; background:linear-gradient(90deg,#a99bff,#a99bffaa);"></div><div class="lbl in" style="left:calc(27.27% + 14px);">Founder Hadid Technology (IoT)</div></div><div class="row" style="top:168px;"><div class="bar" style="left:42.42%; width:57.58%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl in" style="left:calc(42.42% + 14px);">OXIGEN STT Bandung: anggota, sekretaris, ketua, mentor</div></div><div class="row" style="top:214px;"><div class="bar" style="left:45.45%; width:7.58%; background:linear-gradient(90deg,#a99bff,#a99bffaa);"></div><div class="lbl" style="left:calc(53.03% + 10px);">Web developer Icommits</div></div><div class="row" style="top:260px;"><div class="bar" style="left:45.45%; width:18.18%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(63.64% + 10px);">Pelatih robotika SMKN 8 Bandung</div></div><div class="row" style="top:76px;"><div class="bar" style="left:63.64%; width:36.36%; background:linear-gradient(90deg,#a99bff,#a99bffaa);"></div><div class="lbl in" style="left:calc(63.64% + 14px);">Builder Nocturnailed →</div></div><div class="row" style="top:214px;"><div class="bar" style="left:74.24%; width:9.09%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="left:calc(83.33% + 10px);">Skilvul Tech4Impact</div></div><div class="row" style="top:306px;"><div class="bar" style="left:75.76%; width:24.24%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl" style="right:calc(24.24% + 10px);">Staf Gesit STT Bandung (Laravel)</div></div><div class="row" style="top:352px;"><div class="bar" style="left:83.33%; width:9.09%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="right:calc(16.67% + 10px);">Orbit AI Mastery</div></div><div class="row" style="top:398px;"><div class="bar" style="left:86.36%; width:7.58%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="right:calc(13.64% + 10px);">Intern IoT HAVO</div></div><div class="row" style="top:122px;"><div class="bar" style="left:89.39%; width:1.52%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="left:calc(90.91% + 10px);">Investree</div></div><div class="row" style="top:444px;"><div class="bar" style="left:93.94%; width:3.03%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="right:calc(6.06% + 10px);">DTS Golang</div></div></div>
+        
+      </div>
+    </section>
+
+    <section class="slide" data-slide="4">
+      <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">04 / 29</span><span class="slide-tag">Peta</span></div></div>
+      <div class="content slide-content-wrap">
+        <div class="eyebrow">Peta Pengalaman · 2023 sampai kini</div>
+        <h2 class="title">Mengajar, membangun, <span class="accent">dan memimpin.</span></h2>
+        <div class="legend"><span><i style="background:#60a5fa"></i>KAMPUS DAN INDUSTRI</span><span><i style="background:#a99bff"></i>MEMBANGUN</span><span><i style="background:#22d3ee"></i>MENGAJAR DAN MENTOR</span><span><i style="background:#a3e635"></i>KOMUNITAS DAN BELAJAR</span></div><div class="gmap " style="height:525px;"><div class="axis"><span style="left:0.00%;">2023</span><span style="left:25.00%;">2024</span><span style="left:50.00%;">2025</span><span style="left:75.00%;">2026</span><span style="left:100.00%;">2027</span></div><div class="gridline" style="left:0.00%;"></div><div class="gridline" style="left:25.00%;"></div><div class="gridline" style="left:50.00%;"></div><div class="gridline" style="left:75.00%;"></div><div class="gridline" style="left:100.00%;"></div><div class="row" style="top:30px;"><div class="bar" style="left:0.00%; width:33.33%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl in" style="left:calc(0.00% + 14px);">Desainer dan instruktur origami</div></div><div class="row" style="top:59px;"><div class="bar open" style="left:0.00%; width:98.75%; background:linear-gradient(90deg,#a99bff,#a99bffaa);"></div><div class="lbl in" style="left:calc(0.00% + 14px);">Builder Nocturnailed</div></div><div class="row" style="top:88px;"><div class="bar" style="left:0.00%; width:54.17%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl in" style="left:calc(0.00% + 14px);">Software Engineer Pusdatin UTB</div></div><div class="row" style="top:117px;"><div class="bar" style="left:4.17%; width:18.75%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl in" style="left:calc(4.17% + 14px);">Co-Head IT GEYO</div></div><div class="row" style="top:146px;"><div class="bar" style="left:4.17%; width:29.17%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(4.17% + 14px);">Instruktur IoT Nusabot</div></div><div class="row" style="top:175px;"><div class="bar" style="left:14.58%; width:12.50%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl" style="left:calc(27.08% + 10px);">Engineer IoT Unais</div></div><div class="row" style="top:204px;"><div class="bar open" style="left:16.67%; width:82.08%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl in" style="left:calc(16.67% + 14px);">Asisten dosen Teknik Informatika</div></div><div class="row" style="top:233px;"><div class="bar" style="left:18.75%; width:4.17%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl" style="left:calc(22.92% + 10px);">BTPN dan 1000 Startup</div></div><div class="row" style="top:262px;"><div class="bar" style="left:22.92%; width:14.58%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(37.50% + 10px);">Fasilitator ML Dicoding</div></div><div class="row" style="top:291px;"><div class="bar open" style="left:22.92%; width:75.83%; background:linear-gradient(90deg,#a99bff,#a99bffaa);"></div><div class="lbl in" style="left:calc(22.92% + 14px);">Freelance programmer (Laravel, Nuxt)</div></div><div class="row" style="top:30px;"><div class="bar open" style="left:35.42%; width:63.33%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(35.42% + 14px);">Mentor AI Ruby Thalib</div></div><div class="row" style="top:117px;"><div class="bar" style="left:37.50%; width:8.33%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(45.83% + 10px);">Skill Academy Ruangguru</div></div><div class="row" style="top:146px;"><div class="bar open" style="left:37.50%; width:61.25%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(37.50% + 14px);">Trainer Sanbercode: IoT lalu GenAI</div></div><div class="row" style="top:175px;"><div class="bar" style="left:52.08%; width:4.17%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(56.25% + 10px);">Tutor AI Rakamin</div></div><div class="row" style="top:233px;"><div class="bar" style="left:54.17%; width:8.33%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(62.50% + 10px);">Instruktur Rumah Siap Kerja</div></div><div class="row" style="top:262px;"><div class="bar open" style="left:54.17%; width:44.58%; background:linear-gradient(90deg,#60a5fa,#60a5faaa);"></div><div class="lbl in" style="left:calc(54.17% + 14px);">Direktur Data dan Informasi UTB</div></div><div class="row" style="top:88px;"><div class="bar open" style="left:56.25%; width:42.50%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(56.25% + 14px);">Instruktur Binus Center</div></div><div class="row" style="top:320px;"><div class="bar open" style="left:60.42%; width:38.33%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(60.42% + 14px);">Mentor Data Science Intelligo</div></div><div class="row" style="top:117px;"><div class="bar" style="left:62.50%; width:6.25%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(68.75% + 10px);">Mentor AIoT Skilvul</div></div><div class="row" style="top:175px;"><div class="bar open" style="left:68.75%; width:30.00%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(68.75% + 14px);">Mentor Dunia Coding</div></div><div class="row" style="top:349px;"><div class="bar" style="left:72.92%; width:4.17%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(77.08% + 10px);">Mentor Samsung Innovation Campus</div></div><div class="row" style="top:378px;"><div class="bar" style="left:72.92%; width:6.25%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="left:calc(79.17% + 10px);">SME Rakamin dan Bank Mandiri</div></div><div class="row" style="top:407px;"><div class="bar" style="left:72.92%; width:20.83%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl in" style="left:calc(72.92% + 14px);">Master Trainer AI Ready ASEAN</div></div><div class="row" style="top:436px;"><div class="bar open" style="left:75.00%; width:23.75%; background:linear-gradient(90deg,#a3e635,#a3e635aa);"></div><div class="lbl in" style="left:calc(75.00% + 14px);">Penulis Artifisial</div></div><div class="row" style="top:465px;"><div class="bar" style="left:87.50%; width:6.25%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="right:calc(12.50% + 10px);">Mentor dan asesor Samsung SFT</div></div><div class="row" style="top:494px;"><div class="bar" style="left:95.83%; width:2.08%; background:linear-gradient(90deg,#22d3ee,#22d3eeaa);"></div><div class="lbl" style="right:calc(4.17% + 10px);">GenAI Trainer BPSDM Kemendagri</div></div></div>
+        
+      </div>
+    </section>
+
+    <section class="slide" data-slide="5">
+      <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">05 / 29</span><span class="slide-tag">Agenda</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Agenda · 90 Menit</div>
         <h2 class="title">Mayoritas waktu, <span class="accent">kita praktik.</span></h2>
@@ -2100,9 +2209,9 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="4">
+    <section class="slide" data-slide="6">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">04 / 27</span><span class="slide-tag">Pembuka</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">06 / 29</span><span class="slide-tag">Pembuka</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Pembuka</div>
         <h2 class="title">Dari ide ke <span class="accent">URL publik.</span></h2>
@@ -2117,9 +2226,9 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="5">
+    <section class="slide" data-slide="7">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">05 / 27</span><span class="slide-tag">Konsep</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">07 / 29</span><span class="slide-tag">Konsep</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Konsep Inti</div>
         <h2 class="title">Tiga level <span class="accent">bermain dengan AI.</span></h2>
@@ -2128,9 +2237,9 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="6">
+    <section class="slide" data-slide="8">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">06 / 27</span><span class="slide-tag">Konsep</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">08 / 29</span><span class="slide-tag">Konsep</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Pertanyaan untuk Peserta</div>
         <h2 class="title">Siapa yang <span class="accent">bertanggung jawab?</span></h2>
@@ -2145,9 +2254,9 @@ saat aplikasinya <span class="accent">bocor.</span></p>
       </div>
     </section>
 
-    <section class="slide" data-slide="7">
+    <section class="slide" data-slide="9">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">07 / 27</span><span class="slide-tag">Peta Alur</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">09 / 29</span><span class="slide-tag">Peta Alur</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Peta Alur</div>
         <h2 class="title">Mulai dari PRD, <span class="accent">lalu empat tool.</span></h2>
@@ -2168,9 +2277,9 @@ saat aplikasinya <span class="accent">bocor.</span></p>
       </div>
     </section>
 
-    <section class="slide" data-slide="8">
+    <section class="slide" data-slide="10">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">08 / 27</span><span class="slide-tag">Tautan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">10 / 29</span><span class="slide-tag">Tautan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tautan Tool · Siapkan Sebelum Mulai</div>
         <h2 class="title">Buka dan <span class="accent">siapkan akun kalian.</span></h2>
@@ -2179,9 +2288,9 @@ saat aplikasinya <span class="accent">bocor.</span></p>
       </div>
     </section>
 
-    <section class="slide" data-slide="9">
+    <section class="slide" data-slide="11">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">09 / 27</span><span class="slide-tag">Proyek Demo</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">11 / 29</span><span class="slide-tag">Proyek Demo</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Proyek Demo</div>
         <h2 class="title">Portofolio yang <span class="accent">dikelola lewat admin.</span></h2>
@@ -2190,9 +2299,9 @@ saat aplikasinya <span class="accent">bocor.</span></p>
       </div>
     </section>
 
-    <section class="slide" data-slide="10">
+    <section class="slide" data-slide="12">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">10 / 27</span><span class="slide-tag">Tahap 0</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">12 / 29</span><span class="slide-tag">Tahap 0</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 0 · PRD · 7 Menit</div>
         <h2 class="title">PRD dulu, <span class="accent">baru minta AI membangun.</span></h2>
@@ -2212,9 +2321,9 @@ singkat yang bisa diuji. Simpan sebagai PRD.md.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="11">
+    <section class="slide" data-slide="13">
       <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">11 / 27</span><span class="slide-tag">Tahap 0</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">13 / 29</span><span class="slide-tag">Tahap 0</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Hasil PRD · Kita Butuh Apa Saja</div>
         <h2 class="title">Enam bagian PRD <span class="accent">yang kita butuhkan.</span></h2>
@@ -2223,13 +2332,13 @@ singkat yang bisa diuji. Simpan sebagai PRD.md.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="12">
+    <section class="slide" data-slide="14">
       <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">12 / 27</span><span class="slide-tag">Tahap 1</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">14 / 29</span><span class="slide-tag">Tahap 1</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 1 · Desain · 11 Menit</div>
         <h2 class="title">Stitch: dari prompt <span class="accent">ke layar.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Tempel ringkasan PRD</div><div class="card-body" style="font-size:1.1rem;">Sebut layar publik dan layar admin sekaligus.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Iterasi lewat chat</div><div class="card-body" style="font-size:1.1rem;">Ubah warna atau tambah bagian tech stack dengan bahasa biasa.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Ekspor atau lihat kode</div><div class="card-body" style="font-size:1.1rem;">HTML dan Tailwind, opsi ke Figma, dan DESIGN.md sebagai referensi.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.95rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-stitch.txt</span></div><pre>Rancang website portofolio dengan panel admin
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Tempel ringkasan PRD</div><div class="card-body" style="font-size:1.1rem;">Sebut layar publik dan layar admin sekaligus.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Iterasi lewat chat</div><div class="card-body" style="font-size:1.1rem;">Ubah warna atau tambah bagian tech stack dengan bahasa biasa.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Ekspor atau lihat kode</div><div class="card-body" style="font-size:1.1rem;">HTML dan Tailwind, opsi ke Figma, dan DESIGN.md sebagai referensi.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.84rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-stitch.txt</span></div><pre>Rancang website portofolio dengan panel admin
 untuk mahasiswa Teknik Informatika, berdasarkan
 PRD berikut.
 
@@ -2247,9 +2356,9 @@ responsif. Teks antarmuka berbahasa Indonesia.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="13">
+    <section class="slide" data-slide="15">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">13 / 27</span><span class="slide-tag">Tahap 2</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">15 / 29</span><span class="slide-tag">Tahap 2</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 2 · Kode · 21 Menit</div>
         <h2 class="title">Trae: <span class="accent">AI menulis, kita memimpin.</span></h2>
@@ -2272,13 +2381,13 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="14">
+    <section class="slide" data-slide="16">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">14 / 27</span><span class="slide-tag">Firebase</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">16 / 29</span><span class="slide-tag">Firebase</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 2 · Data dan Auth</div>
         <h2 class="title">Firebase: <span class="accent">login dan data siap pakai.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Authentication</div><div class="card-body" style="font-size:1.1rem;">Metode Email/Password, lalu buat akun admin.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Cloud Firestore</div><div class="card-body" style="font-size:1.1rem;">Mulai dari mode produksi, bukan mode uji.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Buat dokumen admins/{uid}</div><div class="card-body" style="font-size:1.1rem;">UID akun admin menjadi penanda siapa boleh menulis.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Salin config web app</div><div class="card-body" style="font-size:1.1rem;">Taruh di .env dan masukkan .env ke .gitignore.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore · struktur data</span></div><pre><span class="com">// Koleksi: projects/{id}</span>
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Authentication</div><div class="card-body" style="font-size:1.1rem;">Metode Email/Password, lalu buat akun admin.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Cloud Firestore</div><div class="card-body" style="font-size:1.1rem;">Mulai dari mode produksi, bukan mode uji.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Buat dokumen admins/{uid}</div><div class="card-body" style="font-size:1.1rem;">UID akun admin menjadi penanda siapa boleh menulis.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Salin config web app</div><div class="card-body" style="font-size:1.1rem;">Taruh di .env dan masukkan .env ke .gitignore.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.88rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore · struktur data</span></div><pre><span class="com">// Koleksi: projects/{id}</span>
 {
   <span class="var">title</span>:       <span class="str">"Sistem Alumni UTB"</span>,
   <span class="var">description</span>: <span class="str">"Platform karier alumni"</span>,
@@ -2295,9 +2404,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="15">
+    <section class="slide" data-slide="17">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">15 / 27</span><span class="slide-tag">Keamanan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">17 / 29</span><span class="slide-tag">Keamanan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 3 · Keamanan</div>
         <h2 class="title">Aturan Firestore adalah <span class="accent">pagar sebenarnya.</span></h2>
@@ -2320,9 +2429,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="16">
+    <section class="slide" data-slide="18">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">16 / 27</span><span class="slide-tag">Tahap 3</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">18 / 29</span><span class="slide-tag">Tahap 3</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 3 · Rilis · 13 Menit</div>
         <h2 class="title">Netlify: <span class="accent">dari repo ke URL publik.</span></h2>
@@ -2342,9 +2451,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="17">
+    <section class="slide" data-slide="19">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">17 / 27</span><span class="slide-tag">Checklist</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">19 / 29</span><span class="slide-tag">Checklist</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Production-Ready</div>
         <h2 class="title">Checklist dari <span class="accent">prototype ke production.</span></h2>
@@ -2353,9 +2462,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="18">
+    <section class="slide" data-slide="20">
       <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">18 / 27</span><span class="slide-tag">Jebakan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">20 / 29</span><span class="slide-tag">Jebakan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Jebakan Umum</div>
         <h2 class="title">Enam hal yang <span class="accent">paling sering rusak.</span></h2>
@@ -2364,9 +2473,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="19">
+    <section class="slide" data-slide="21">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">19 / 27</span><span class="slide-tag">Prompt</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">21 / 29</span><span class="slide-tag">Prompt</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Templat Prompt</div>
         <h2 class="title">Prompt jelas, <span class="accent">kode bisa diuji.</span></h2>
@@ -2375,9 +2484,9 @@ Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="20">
+    <section class="slide" data-slide="22">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">20 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">22 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Token Habis?</div>
         <h2 class="title">Pakai <span class="accent">API custom</span> sebagai cadangan.</h2>
@@ -2394,9 +2503,9 @@ Header   : Authorization: Bearer sk-...</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="21">
+    <section class="slide" data-slide="23">
       <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">21 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">23 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Model untuk Coding</div>
         <h2 class="title">Model <span class="accent">gratis dan murah</span> untuk kode.</h2>
@@ -2405,9 +2514,9 @@ Header   : Authorization: Bearer sk-...</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="22">
+    <section class="slide" data-slide="24">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">22 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">24 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Model untuk Fitur AI</div>
         <h2 class="title">Fitur AI di aplikasi: <span class="accent">pilih yang kecil.</span></h2>
@@ -2416,9 +2525,9 @@ Header   : Authorization: Bearer sk-...</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="23">
+    <section class="slide" data-slide="25">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">23 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">25 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Hitung Biaya</div>
         <h2 class="title">Biaya per <span class="accent">1.000 permintaan.</span></h2>
@@ -2427,9 +2536,9 @@ Header   : Authorization: Bearer sk-...</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="24">
+    <section class="slide" data-slide="26">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">24 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">26 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Anti Boncos</div>
         <h2 class="title">Enam pagar <span class="accent">agar biaya tidak bocor.</span></h2>
@@ -2438,9 +2547,9 @@ Header   : Authorization: Bearer sk-...</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="25">
+    <section class="slide" data-slide="27">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">25 / 27</span><span class="slide-tag">Bonus</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">27 / 29</span><span class="slide-tag">Bonus</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Bonus · Implementasi</div>
         <h2 class="title">Fitur AI lewat <span class="accent">Netlify Function.</span></h2>
@@ -2468,9 +2577,9 @@ export const config = { path: '/api/ask' };</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="26">
+    <section class="slide" data-slide="28">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">26 / 27</span><span class="slide-tag">Takeaways</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">28 / 29</span><span class="slide-tag">Takeaways</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Ringkasan · Key Takeaways</div>
         <h2 class="title">Tiga hal yang <span class="accent">harus dibawa pulang.</span></h2>
@@ -2479,9 +2588,9 @@ export const config = { path: '/api/ask' };</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="27">
+    <section class="slide" data-slide="29">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">27 / 27</span><span class="slide-tag">Terima Kasih</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">29 / 29</span><span class="slide-tag">Terima Kasih</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Penutup · Q&amp;A</div>
         <h2 class="title">Terima kasih, <span class="accent">mari berdiskusi.</span></h2>
@@ -2498,7 +2607,7 @@ export const config = { path: '/api/ask' };</pre></div></div>
 
   <div class="nav-controls">
     <button class="nav-btn" id="prev">←</button>
-    <div class="nav-counter"><span class="current" id="current">01</span> / <span id="total">27</span></div>
+    <div class="nav-counter"><span class="current" id="current">01</span> / <span id="total">29</span></div>
     <button class="nav-btn" id="next">→</button>
   </div>
   <div class="hint"><kbd>←</kbd> <kbd>→</kbd> navigasi · <kbd>F</kbd> layar penuh</div>
