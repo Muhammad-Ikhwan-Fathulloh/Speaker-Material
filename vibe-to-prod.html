@@ -2021,6 +2021,31 @@
       }
     }
   </style>
+<style>
+    /* Font besar untuk layar presentasi / Zoom */
+    html, body { font-size: 22px; }
+    h2.title { font-size: clamp(2.6rem, 4.6vw, 4rem); }
+    .eyebrow { font-size: 15px; }
+    .card-body { font-size: 1.15rem; line-height: 1.55; }
+    .card-title { font-size: 1.6rem !important; }
+    .card-num { font-size: 14px; }
+    .highlight-box { font-size: 1.25rem; }
+    .lead { font-size: 1.4rem; }
+    .comp-table td { font-size: 1.3rem; padding: 8px 20px; }
+    .comp-table th { font-size: 15px; }
+    .code-block { font-size: 1.05rem; }
+    .flow-node strong { font-size: 1.5rem; }
+    .flow-node span { font-size: 14px; }
+    .stat-label { font-size: 15px; }
+    .ref-source { font-size: 15px; }
+    .ref-source a { font-weight: 700; }
+    .slide-num, .slide-tag { font-size: 14px; }
+    a.linkcard { text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 10px; cursor: pointer; }
+    a.linkcard:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .linkurl { font-family: 'JetBrains Mono', monospace; font-size: 15px; color: var(--accent-2); font-weight: 600; word-break: break-all; }
+    a.btn { display: inline-block; margin: 6px 10px 0 0; padding: 8px 18px; border-radius: 100px; background: var(--accent); color: #fff !important;
+      font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700; text-decoration: none; letter-spacing: 0.05em; }
+  </style>
 </head>
 
 
@@ -2047,7 +2072,7 @@
           </div>
           <div style="margin-left:auto; text-align:right; font-family:'JetBrains Mono', monospace; font-size:12px; color:var(--muted); letter-spacing:0.1em;">
             <div style="color:var(--accent); font-weight:600;">MODERATOR · KRISNA MULYADI</div>
-            <div>90 MENIT · LIVE DEMO</div>
+            <div>90 MENIT · PRD + LIVE DEMO</div>
           </div>
         </div>
       </div>
@@ -2055,7 +2080,7 @@
 
     <section class="slide" data-slide="2">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">02 / 18</span><span class="slide-tag">Pembicara</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">02 / 21</span><span class="slide-tag">Pembicara</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Perkenalan Pembicara</div>
         <h2 class="title">Satu orang, <span class="accent">banyak sistem di produksi.</span></h2>
@@ -2071,18 +2096,18 @@ mengajar AI serta pemrograman.</p>
 
     <section class="slide" data-slide="3">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">03 / 18</span><span class="slide-tag">Agenda</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">03 / 21</span><span class="slide-tag">Agenda</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Agenda · 90 Menit</div>
-        <h2 class="title">Lebih dari separuh waktu, <span class="accent">kita praktik langsung.</span></h2>
-        <table class="comp-table"><thead><tr><th>Menit</th><th>Segmen</th><th>Isi</th></tr></thead><tbody><tr><td>00-05</td><td style="color:var(--text); font-weight:600;">Pembukaan</td><td>Hook dan hasil akhir yang akan kita bangun</td></tr><tr><td>05-15</td><td style="color:var(--text); font-weight:600;">Konsep</td><td>Vibe coding, AI-assisted, production</td></tr><tr class="highlight"><td>15-27</td><td style="color:var(--text); font-weight:600;">Tahap 1 · Desain</td><td>Stitch: prompt ke UI</td></tr><tr class="highlight"><td>27-52</td><td style="color:var(--text); font-weight:600;">Tahap 2 · Kode</td><td>Trae + Vue 3 + Firebase</td></tr><tr class="highlight"><td>52-67</td><td style="color:var(--text); font-weight:600;">Tahap 3 · Rilis</td><td>Keamanan, GitHub, Netlify</td></tr><tr><td>67-75</td><td style="color:var(--text); font-weight:600;">Production-ready</td><td>Checklist dan jebakan umum</td></tr><tr><td>75-90</td><td style="color:var(--text); font-weight:600;">Q&amp;A</td><td>Tanya jawab dan penutup</td></tr></tbody></table>
+        <h2 class="title">Mayoritas waktu, <span class="accent">kita praktik.</span></h2>
+        <table class="comp-table"><thead><tr><th>Menit</th><th>Segmen</th><th>Isi</th></tr></thead><tbody><tr><td>00-05</td><td style="color:var(--text); font-weight:600;">Pembukaan</td><td>Hook dan hasil akhir yang akan kita bangun</td></tr><tr><td>05-15</td><td style="color:var(--text); font-weight:600;">Konsep</td><td>Vibe coding, AI-assisted, production</td></tr><tr class="highlight"><td>15-22</td><td style="color:var(--text); font-weight:600;">Tahap 0 · PRD</td><td>Tulis kebutuhan sebelum meminta AI membangun</td></tr><tr class="highlight"><td>22-33</td><td style="color:var(--text); font-weight:600;">Tahap 1 · Desain</td><td>Stitch: PRD ke UI</td></tr><tr class="highlight"><td>33-54</td><td style="color:var(--text); font-weight:600;">Tahap 2 · Kode</td><td>Trae + Vue 3 + Firebase</td></tr><tr class="highlight"><td>54-67</td><td style="color:var(--text); font-weight:600;">Tahap 3 · Rilis</td><td>Keamanan, GitHub, Netlify</td></tr><tr><td>67-75</td><td style="color:var(--text); font-weight:600;">Production-ready</td><td>Checklist dan jebakan umum</td></tr><tr><td>75-90</td><td style="color:var(--text); font-weight:600;">Q&amp;A</td><td>Tanya jawab dan penutup</td></tr></tbody></table>
         
       </div>
     </section>
 
     <section class="slide" data-slide="4">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">04 / 18</span><span class="slide-tag">Pembuka</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">04 / 21</span><span class="slide-tag">Pembuka</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Pembuka</div>
         <h2 class="title">Dari ide ke <span class="accent">URL publik.</span></h2>
@@ -2099,7 +2124,7 @@ mengajar AI serta pemrograman.</p>
 
     <section class="slide" data-slide="5">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">05 / 18</span><span class="slide-tag">Konsep</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">05 / 21</span><span class="slide-tag">Konsep</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Konsep Inti</div>
         <h2 class="title">Tiga level <span class="accent">bermain dengan AI.</span></h2>
@@ -2110,7 +2135,7 @@ mengajar AI serta pemrograman.</p>
 
     <section class="slide" data-slide="6">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">06 / 18</span><span class="slide-tag">Konsep</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">06 / 21</span><span class="slide-tag">Konsep</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Pertanyaan untuk Peserta</div>
         <h2 class="title">Siapa yang <span class="accent">bertanggung jawab?</span></h2>
@@ -2127,11 +2152,12 @@ saat aplikasinya <span class="accent">bocor.</span></p>
 
     <section class="slide" data-slide="7">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">07 / 18</span><span class="slide-tag">Peta Alur</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">07 / 21</span><span class="slide-tag">Peta Alur</span></div></div>
       <div class="content slide-content-wrap">
-        <div class="eyebrow">Peta 4 Tahap</div>
-        <h2 class="title">Satu alur, <span class="accent">empat tool.</span></h2>
+        <div class="eyebrow">Peta Alur</div>
+        <h2 class="title">Mulai dari PRD, <span class="accent">lalu empat tool.</span></h2>
         <div class="flow" style="margin-top:5vh;">
+<div class="flow-node"><strong>PRD</strong><span>Kebutuhan</span></div><div class="flow-arrow">→</div>
 <div class="flow-node"><strong>Stitch</strong><span>Desain UI</span></div><div class="flow-arrow">→</div>
 <div class="flow-node"><strong>Trae + Vue</strong><span>Kode dengan AI</span></div><div class="flow-arrow">→</div>
 <div class="flow-node"><strong>Firebase</strong><span>Auth + Firestore</span></div><div class="flow-arrow">→</div>
@@ -2148,8 +2174,19 @@ saat aplikasinya <span class="accent">bocor.</span></p>
     </section>
 
     <section class="slide" data-slide="8">
+      <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">08 / 21</span><span class="slide-tag">Tautan</span></div></div>
+      <div class="content slide-content-wrap">
+        <div class="eyebrow">Tautan Tool · Siapkan Sebelum Mulai</div>
+        <h2 class="title">Buka dan <span class="accent">siapkan akun kalian.</span></h2>
+        <div class="grid-3" style="margin-top:3vh; flex:1; align-content:center;"><a class="card linkcard" href="https://stitch.withgoogle.com" target="_blank" rel="noopener"><div class="card-num">TAHAP 1 · DESAIN</div><div class="card-title">Google Stitch</div><div class="linkurl">stitch.withgoogle.com</div></a><a class="card linkcard" href="https://www.trae.ai/download" target="_blank" rel="noopener"><div class="card-num">TAHAP 2 · KODE</div><div class="card-title">Download Trae</div><div class="linkurl">www.trae.ai/download</div></a><a class="card linkcard" href="https://console.firebase.google.com" target="_blank" rel="noopener"><div class="card-num">TAHAP 2 · DATA DAN AUTH</div><div class="card-title">Firebase Console</div><div class="linkurl">console.firebase.google.com</div></a><a class="card linkcard" href="https://github.com" target="_blank" rel="noopener"><div class="card-num">TAHAP 3 · REPO</div><div class="card-title">GitHub</div><div class="linkurl">github.com</div></a><a class="card linkcard" href="https://app.netlify.com" target="_blank" rel="noopener"><div class="card-num">TAHAP 3 · RILIS</div><div class="card-title">Netlify</div><div class="linkurl">app.netlify.com</div></a><a class="card linkcard" href="https://vuejs.org" target="_blank" rel="noopener"><div class="card-num">FRAMEWORK</div><div class="card-title">Vue.js</div><div class="linkurl">vuejs.org</div></a></div>
+        
+      </div>
+    </section>
+
+    <section class="slide" data-slide="9">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">08 / 18</span><span class="slide-tag">Proyek Demo</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">09 / 21</span><span class="slide-tag">Proyek Demo</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Proyek Demo</div>
         <h2 class="title">Portofolio yang <span class="accent">dikelola lewat admin.</span></h2>
@@ -2158,59 +2195,95 @@ saat aplikasinya <span class="accent">bocor.</span></p>
       </div>
     </section>
 
-    <section class="slide" data-slide="9">
-      <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">09 / 18</span><span class="slide-tag">Tahap 1</span></div></div>
+    <section class="slide" data-slide="10">
+      <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">10 / 21</span><span class="slide-tag">Tahap 0</span></div></div>
       <div class="content slide-content-wrap">
-        <div class="eyebrow">Tahap 1 · Desain · 12 Menit</div>
-        <h2 class="title">Stitch: dari prompt <span class="accent">ke layar.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Tulis prompt desain</div><div class="card-body" style="font-size:0.95rem;">Sebut layar publik dan layar admin sekaligus.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Iterasi lewat chat</div><div class="card-body" style="font-size:0.95rem;">Ubah warna atau tambah bagian tech stack dengan bahasa biasa.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Ekspor atau lihat kode</div><div class="card-body" style="font-size:0.95rem;">HTML dan Tailwind, opsi ke Figma, dan DESIGN.md sebagai referensi.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-stitch.txt</span></div><pre>Design a personal portfolio website with an admin
-panel for a software engineering student.
+        <div class="eyebrow">Tahap 0 · PRD · 7 Menit</div>
+        <h2 class="title">PRD dulu, <span class="accent">baru minta AI membangun.</span></h2>
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Minta AI menulis PRD</div><div class="card-body" style="font-size:1.1rem;">Tujuan, pengguna, fitur wajib, di luar cakupan.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Baca dan koreksi</div><div class="card-body" style="font-size:1.1rem;">Hapus yang tidak perlu. Manusia memutuskan cakupan.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Simpan sebagai PRD.md</div><div class="card-body" style="font-size:1.1rem;">Dipakai sebagai masukan untuk Stitch dan Trae.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.95rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-prd.txt</span></div><pre>Kamu adalah product manager. Buatkan PRD singkat
+(maksimal 1 halaman) untuk website portofolio
+dengan panel admin, untuk mahasiswa Teknik
+Informatika.
 
-Public screens: home with hero and short bio,
-projects grid (image, title, tech tags, links),
-project detail, contact form.
+Isi PRD: tujuan, pengguna, fitur wajib,
+di luar cakupan, struktur data, teknologi
+(Vue 3, Firebase Auth, Firestore, Netlify),
+persyaratan keamanan, dan kriteria selesai.
 
-Admin screens: login, dashboard with a projects
-table (edit, delete, published toggle),
-add/edit project form, messages inbox.
-
-Modern, dark navy with teal accent, responsive.</pre></div></div>
-        <div class="ref-source">↳ Referensi: <a href="https://stitch.withgoogle.com" target="_blank">Google Stitch</a> · <a href="https://developers.googleblog.com/en/stitch-a-new-way-to-design-uis/" target="_blank">Google Developers Blog</a></div>
+Tulis dalam bahasa Indonesia, berupa poin
+singkat yang bisa diuji. Simpan sebagai PRD.md.</pre></div></div>
+        
       </div>
     </section>
 
-    <section class="slide" data-slide="10">
-      <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">10 / 18</span><span class="slide-tag">Tahap 2</span></div></div>
+    <section class="slide" data-slide="11">
+      <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">11 / 21</span><span class="slide-tag">Tahap 0</span></div></div>
       <div class="content slide-content-wrap">
-        <div class="eyebrow">Tahap 2 · Kode · 25 Menit</div>
+        <div class="eyebrow">Hasil PRD · Kita Butuh Apa Saja</div>
+        <h2 class="title">Enam bagian PRD <span class="accent">yang kita butuhkan.</span></h2>
+        <table class="comp-table"><thead><tr><th>Bagian</th><th>Isi untuk demo</th></tr></thead><tbody><tr><td>Tujuan</td><td>Portofolio publik yang kontennya dikelola pemilik tanpa mengubah kode</td></tr><tr><td>Pengguna</td><td>Pengunjung (lihat proyek, kirim pesan) dan admin (kelola proyek dan pesan)</td></tr><tr><td>Fitur wajib</td><td>Beranda, daftar dan detail proyek, form kontak, login admin, CRUD proyek, tombol terbit, kotak pesan</td></tr><tr><td>Di luar cakupan</td><td>Unggah file gambar, banyak admin, komentar, blog</td></tr><tr><td>Teknologi</td><td>Vue 3 + Vite, Router, Pinia, Tailwind, Firebase Auth dan Firestore, Netlify</td></tr><tr><td>Kriteria selesai</td><td>Admin bisa login dan menambah proyek di URL publik; pengunjung hanya melihat proyek terbit</td></tr></tbody></table>
+        
+      </div>
+    </section>
+
+    <section class="slide" data-slide="12">
+      <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">12 / 21</span><span class="slide-tag">Tahap 1</span></div></div>
+      <div class="content slide-content-wrap">
+        <div class="eyebrow">Tahap 1 · Desain · 11 Menit</div>
+        <h2 class="title">Stitch: dari prompt <span class="accent">ke layar.</span></h2>
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Tempel ringkasan PRD</div><div class="card-body" style="font-size:1.1rem;">Sebut layar publik dan layar admin sekaligus.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Iterasi lewat chat</div><div class="card-body" style="font-size:1.1rem;">Ubah warna atau tambah bagian tech stack dengan bahasa biasa.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Ekspor atau lihat kode</div><div class="card-body" style="font-size:1.1rem;">HTML dan Tailwind, opsi ke Figma, dan DESIGN.md sebagai referensi.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.95rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-stitch.txt</span></div><pre>Rancang website portofolio dengan panel admin
+untuk mahasiswa Teknik Informatika, berdasarkan
+PRD berikut.
+
+Layar publik: beranda dengan hero dan bio
+singkat, grid proyek (gambar, judul, tag
+teknologi, tautan), detail proyek, form kontak.
+
+Layar admin: login, dashboard dengan tabel
+proyek (ubah, hapus, tombol terbit), form
+tambah dan ubah proyek, kotak pesan masuk.
+
+Gaya modern, biru tua dengan aksen teal,
+responsif. Teks antarmuka berbahasa Indonesia.</pre></div></div>
+        <div class="ref-source"><a class="btn" href="https://stitch.withgoogle.com" target="_blank">BUKA STITCH →</a><a class="btn" href="https://developers.googleblog.com/en/stitch-a-new-way-to-design-uis/" target="_blank">PANDUAN</a></div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="13">
+      <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">13 / 21</span><span class="slide-tag">Tahap 2</span></div></div>
+      <div class="content slide-content-wrap">
+        <div class="eyebrow">Tahap 2 · Kode · 21 Menit</div>
         <h2 class="title">Trae: <span class="accent">AI menulis, kita memimpin.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Scaffold Vue 3 + Vite</div><div class="card-body" style="font-size:0.95rem;">Pilih Router dan Pinia, lalu buka mode Builder atau SOLO.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Pecah desain jadi komponen</div><div class="card-body" style="font-size:0.95rem;">HomeView, ProjectCard, AdminLogin, AdminDashboard, ProjectForm.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Hubungkan Firebase</div><div class="card-body" style="font-size:0.95rem;">Config di .env berawalan VITE_, lalu Auth dan CRUD projects.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Debug satu error nyata</div><div class="card-body" style="font-size:0.95rem;">Baca pesan error, tempel ke AI, minta penjelasan sebelum menerima perbaikan.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-trae.txt</span></div><pre>Gunakan Vue 3 (script setup), Vue Router,
-Pinia, Tailwind, dan Firebase v9+ modular SDK.
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Scaffold Vue 3 + Vite</div><div class="card-body" style="font-size:1.1rem;">Masukkan PRD.md ke project, buka mode Builder atau SOLO.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Pecah desain jadi komponen</div><div class="card-body" style="font-size:1.1rem;">HomeView, ProjectCard, AdminLogin, AdminDashboard, ProjectForm.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Hubungkan Firebase</div><div class="card-body" style="font-size:1.1rem;">Config di .env berawalan VITE_, lalu Auth dan CRUD projects.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Debug satu error nyata</div><div class="card-body" style="font-size:1.1rem;">Baca pesan error, tempel ke AI, minta penjelasan sebelum menerima perbaikan.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.74rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>prompt-trae.txt</span></div><pre>Baca PRD.md dan gunakan desain terlampir.
+
+Stack: Vue 3 (script setup), Vue Router, Pinia,
+Tailwind, Firebase v9+ modular SDK.
 
 Buat halaman publik (Home, Projects,
 ProjectDetail, Contact) dan area /admin
-(Login, Dashboard, ProjectForm, Messages)
-dari desain terlampir.
+(Login, Dashboard, ProjectForm, Messages).
 
 Data proyek di Firestore koleksi projects.
 Login admin pakai Firebase Auth email/password.
 Route /admin/* hanya untuk user yang login.
 Pengunjung hanya melihat published == true.
 Jangan hardcode kunci, pakai import.meta.env.
-Jelaskan setiap file yang kamu buat.</pre></div></div>
-        <div class="ref-source">↳ Referensi: <a href="https://www.trae.ai/blog/product_solo" target="_blank">Trae SOLO</a></div>
+Kerjakan per langkah dan jelaskan setiap file.</pre></div></div>
+        <div class="ref-source"><a class="btn" href="https://www.trae.ai/download" target="_blank">DOWNLOAD TRAE →</a><a class="btn" href="https://www.trae.ai/blog/product_solo" target="_blank">TRAE SOLO</a></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="11">
+    <section class="slide" data-slide="14">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">11 / 18</span><span class="slide-tag">Firebase</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">14 / 21</span><span class="slide-tag">Firebase</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 2 · Data dan Auth</div>
-        <h2 class="title">Firebase: <span class="accent">login dan data tanpa server sendiri.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Aktifkan Authentication</div><div class="card-body" style="font-size:0.95rem;">Metode Email/Password, lalu buat akun admin.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Aktifkan Cloud Firestore</div><div class="card-body" style="font-size:0.95rem;">Mulai dari mode produksi, bukan mode uji.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Buat dokumen admins/{uid}</div><div class="card-body" style="font-size:0.95rem;">UID akun admin menjadi penanda siapa boleh menulis.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:1.6rem; min-width:44px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.1rem;">Salin config web app</div><div class="card-body" style="font-size:0.95rem;">Taruh di .env dan masukkan .env ke .gitignore.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore · struktur data</span></div><pre><span class="com">// Koleksi: projects/{id}</span>
+        <h2 class="title">Firebase: <span class="accent">login dan data siap pakai.</span></h2>
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">01</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Authentication</div><div class="card-body" style="font-size:1.1rem;">Metode Email/Password, lalu buat akun admin.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">02</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Aktifkan Cloud Firestore</div><div class="card-body" style="font-size:1.1rem;">Mulai dari mode produksi, bukan mode uji.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">03</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Buat dokumen admins/{uid}</div><div class="card-body" style="font-size:1.1rem;">UID akun admin menjadi penanda siapa boleh menulis.</div></div></div><div style="display:flex; gap:16px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line-soft);"><div class="takeaway-num" style="font-size:2rem; min-width:56px;">04</div><div><div style="font-family:'Space Grotesk'; font-weight:700; font-size:1.35rem;">Salin config web app</div><div class="card-body" style="font-size:1.1rem;">Taruh di .env dan masukkan .env ke .gitignore.</div></div></div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore · struktur data</span></div><pre><span class="com">// Koleksi: projects/{id}</span>
 {
   <span class="var">title</span>:       <span class="str">"Sistem Alumni UTB"</span>,
   <span class="var">description</span>: <span class="str">"Platform karier alumni"</span>,
@@ -2223,17 +2296,17 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
 
 <span class="com">// Koleksi: admins/{uid}  (dibuat manual di console)</span>
 { <span class="var">role</span>: <span class="str">"owner"</span> }</pre></div></div>
-        <div class="ref-source">↳ Referensi: <a href="https://firebase.google.com/docs/projects/billing/firebase-pricing-plans" target="_blank">Paket harga Firebase</a></div>
+        <div class="ref-source"><a class="btn" href="https://console.firebase.google.com" target="_blank">FIREBASE CONSOLE →</a><a class="btn" href="https://firebase.google.com/docs/projects/billing/firebase-pricing-plans" target="_blank">PAKET HARGA</a></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="12">
+    <section class="slide" data-slide="15">
       <div class="bg-anim"><div class="bg-layer bg-wave"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">12 / 18</span><span class="slide-tag">Keamanan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">15 / 21</span><span class="slide-tag">Keamanan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Tahap 3 · Keamanan</div>
         <h2 class="title">Aturan Firestore adalah <span class="accent">pagar sebenarnya.</span></h2>
-        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div style="display:flex; flex-direction:column; gap:16px;"><div class="highlight-box"><strong>Route guard hanya tampilan.</strong><br>Halaman admin boleh terkunci di UI, tetapi data tetap bisa diubah lewat SDK jika aturan terbuka.</div><div class="highlight-box"><strong>Kunci config bukan rahasia.</strong><br>Yang melindungi data adalah aturan Firestore dan daftar domain yang diizinkan.</div><div class="highlight-box"><strong>Demonstrasikan dulu.</strong><br>Tunjukkan mode uji terbuka, lalu ganti dengan aturan ini.</div></div><div class="code-block" style="display:flex; flex-direction:column;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore.rules</span></div><pre><span class="kw">match</span> /projects/{id} {
+        <div class="grid-split" style="margin-top:2vh; flex:1; min-height:0;"><div style="display:flex; flex-direction:column; gap:16px;"><div class="highlight-box"><strong>Route guard hanya tampilan.</strong><br>Halaman admin boleh terkunci di UI, tetapi data tetap bisa diubah lewat SDK jika aturan terbuka.</div><div class="highlight-box"><strong>Kunci config bukan rahasia.</strong><br>Yang melindungi data adalah aturan Firestore dan daftar domain yang diizinkan.</div></div><div class="code-block" style="display:flex; flex-direction:column; font-size:0.74rem;"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>firestore.rules</span></div><pre><span class="kw">match</span> /projects/{id} {
   <span class="kw">allow read</span>: <span class="kw">if</span> resource.data.published == <span class="kw">true</span>
                 || <span class="fn">isAdmin</span>();
   <span class="kw">allow write</span>: <span class="kw">if</span> <span class="fn">isAdmin</span>();
@@ -2248,15 +2321,15 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
   <span class="kw">return</span> request.auth != <span class="kw">null</span> &amp;&amp;
     exists(/databases/$(database)/documents/admins/$(request.auth.uid));
 }</pre></div></div>
-        <div class="ref-source">↳ Query pengunjung wajib memakai where("published", "==", true) agar sesuai aturan</div>
+        <div class="ref-source">↳ Demonstrasikan dulu mode uji terbuka, lalu ganti dengan aturan ini. Query pengunjung wajib memakai where("published", "==", true)</div>
       </div>
     </section>
 
-    <section class="slide" data-slide="13">
+    <section class="slide" data-slide="16">
       <div class="bg-anim"><div class="bg-layer bg-flow-h"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">13 / 18</span><span class="slide-tag">Tahap 3</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">16 / 21</span><span class="slide-tag">Tahap 3</span></div></div>
       <div class="content slide-content-wrap">
-        <div class="eyebrow">Tahap 3 · Rilis · 15 Menit</div>
+        <div class="eyebrow">Tahap 3 · Rilis · 13 Menit</div>
         <h2 class="title">Netlify: <span class="accent">dari repo ke URL publik.</span></h2>
         <div class="flow" style="margin-top:4vh;">
 <div class="flow-node"><strong>Push</strong><span>GitHub</span></div><div class="flow-arrow">→</div>
@@ -2270,24 +2343,24 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
 <div class="card"><div class="card-num">AUTH</div><div class="card-title">Domain diizinkan</div><div class="card-body">Tambahkan domain Netlify ke Authorized domains di Firebase Authentication.</div></div>
 </div>
 <div class="highlight-box" style="margin-top:2vh;"><strong>Uji di URL publik:</strong> login admin, tambah satu proyek, lalu buka sebagai pengunjung.</div>
-        
+        <div class="ref-source"><a class="btn" href="https://github.com" target="_blank">GITHUB →</a><a class="btn" href="https://app.netlify.com" target="_blank">NETLIFY →</a></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="14">
+    <section class="slide" data-slide="17">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">14 / 18</span><span class="slide-tag">Checklist</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">17 / 21</span><span class="slide-tag">Checklist</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Production-Ready</div>
         <h2 class="title">Checklist dari <span class="accent">prototype ke production.</span></h2>
-        <div class="grid-2" style="margin-top:2vh;"><div class="card"><div class="card-num">KEAMANAN</div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Aturan Firestore per pemilik, tanpa mode uji terbuka</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Hanya akun di admins yang bisa menulis</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Authorized domains hanya berisi domain yang dipakai</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Tidak ada rahasia di repo, .env di .gitignore</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Validasi input di form dan di aturan data</span></div></div><div class="card"><div class="card-num">KUALITAS DAN RILIS</div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Kode dibaca dan dipahami, bukan hanya dijalankan</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Error dan loading ditangani dengan jelas</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Uji manual di HP dan laptop, uji otomatis untuk logika penting</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Build bersih dan deploy preview dicoba sebelum rilis</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1rem;">Pantau kuota Firebase dan siapkan rollback di Netlify</span></div></div></div>
+        <div class="grid-2" style="margin-top:2vh;"><div class="card"><div class="card-num">KEAMANAN</div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Aturan Firestore per pemilik, tanpa mode uji terbuka</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Hanya akun di admins yang bisa menulis</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Authorized domains hanya berisi domain yang dipakai</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Tidak ada rahasia di repo, .env di .gitignore</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Validasi input di form dan di aturan data</span></div></div><div class="card"><div class="card-num">KUALITAS DAN RILIS</div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Kode dibaca dan dipahami, bukan hanya dijalankan</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Error dan loading ditangani dengan jelas</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Uji manual di HP dan laptop, uji otomatis untuk logika penting</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Build bersih dan deploy preview dicoba sebelum rilis</span></div><div style="display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line-soft);"><span style="color:var(--accent); font-weight:700;">☐</span><span class="card-body" style="font-size:1.2rem;">Pantau kuota Firebase dan siapkan rollback di Netlify</span></div></div></div>
         
       </div>
     </section>
 
-    <section class="slide" data-slide="15">
+    <section class="slide" data-slide="18">
       <div class="bg-anim"><div class="bg-layer bg-flow-v"></div><div class="blob blob-1"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">15 / 18</span><span class="slide-tag">Jebakan</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">18 / 21</span><span class="slide-tag">Jebakan</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Jebakan Umum</div>
         <h2 class="title">Enam hal yang <span class="accent">paling sering rusak.</span></h2>
@@ -2296,20 +2369,20 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="16">
+    <section class="slide" data-slide="19">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">16 / 18</span><span class="slide-tag">Prompt</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">19 / 21</span><span class="slide-tag">Prompt</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Templat Prompt</div>
-        <h2 class="title">Prompt yang jelas <span class="accent">menghasilkan kode yang bisa diuji.</span></h2>
+        <h2 class="title">Prompt jelas, <span class="accent">kode bisa diuji.</span></h2>
         <div class="flow" style="margin-top:5vh;"><div class="flow-node"><strong>Konteks</strong><span>Stack dan versi</span></div><div class="flow-arrow">+</div><div class="flow-node"><strong>Tujuan</strong><span>Satu fitur</span></div><div class="flow-arrow">+</div><div class="flow-node"><strong>Batasan</strong><span>Yang tidak boleh diubah</span></div><div class="flow-arrow">+</div><div class="flow-node"><strong>Format</strong><span>File dan penjelasan</span></div><div class="flow-arrow">+</div><div class="flow-node"><strong>Verifikasi</strong><span>Cara menguji hasil</span></div></div><div class="highlight-box" style="margin-top:5vh;"><strong>Contoh Verifikasi:</strong> "Setelah selesai, beri langkah untuk menjalankan dan menguji login admin serta tambah proyek."</div>
         
       </div>
     </section>
 
-    <section class="slide" data-slide="17">
+    <section class="slide" data-slide="20">
       <div class="bg-anim"><div class="bg-layer bg-neural"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">17 / 18</span><span class="slide-tag">Takeaways</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">20 / 21</span><span class="slide-tag">Takeaways</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Ringkasan · Key Takeaways</div>
         <h2 class="title">Tiga hal yang <span class="accent">harus dibawa pulang.</span></h2>
@@ -2318,9 +2391,9 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
       </div>
     </section>
 
-    <section class="slide" data-slide="18">
+    <section class="slide" data-slide="21">
       <div class="bg-anim"><div class="bg-layer bg-circuit"></div><div class="blob blob-3"></div></div>
-      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">18 / 18</span><span class="slide-tag">Terima Kasih</span></div></div>
+      <div class="topbar"><div class="logo-group"><img src="https://nocturnailed.com/images/nocturnailed.png" style="height: 32px;" alt="Nocturnailed"><span class="pill" style="margin-left:12px;">Vibe to Prod</span></div><div class="slide-meta"><span class="slide-num">21 / 21</span><span class="slide-tag">Terima Kasih</span></div></div>
       <div class="content slide-content-wrap">
         <div class="eyebrow">Penutup · Q&amp;A</div>
         <h2 class="title">Terima kasih, <span class="accent">mari berdiskusi.</span></h2>
@@ -2337,7 +2410,7 @@ Jelaskan setiap file yang kamu buat.</pre></div></div>
 
   <div class="nav-controls">
     <button class="nav-btn" id="prev">←</button>
-    <div class="nav-counter"><span class="current" id="current">01</span> / <span id="total">18</span></div>
+    <div class="nav-counter"><span class="current" id="current">01</span> / <span id="total">21</span></div>
     <button class="nav-btn" id="next">→</button>
   </div>
   <div class="hint"><kbd>←</kbd> <kbd>→</kbd> navigasi · <kbd>F</kbd> layar penuh</div>
